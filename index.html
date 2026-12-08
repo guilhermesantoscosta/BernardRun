@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BernardRun</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#9ec9ee;font-family:system-ui,sans-serif;color:#fff}
+#hud{position:fixed;left:16px;top:12px;text-shadow:0 1px 4px #000;font-size:18px;line-height:1.5;pointer-events:none}
+#kmh{font-size:44px;font-weight:700}
+#garage{position:fixed;inset:0;background:rgba(10,20,30,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#garage h1{margin:0}#garage p{margin:0 0 8px}
+#garage button{width:220px;padding:12px;font-size:18px;border:0;border-radius:10px;background:#f2b134;color:#222;font-weight:600;cursor:pointer}
+#garage button:hover{background:#ffd066}
+#foot{position:fixed;right:10px;bottom:6px;font-size:12px;opacity:.9;text-shadow:0 1px 3px #000}
+</style></head><body>
+<div id="hud"><div id="kmh">0 km/h</div><div id="lap"></div><div id="place"></div></div>
+<div id="garage"></div>
+<div id="foot">Setas/WASD dirigir · R reiniciar · C trocar de carro · © Contribuidores do OpenStreetMap · Carros: Quaternius (CC0)</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="game.js"></script></body></html>

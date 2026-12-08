@@ -1,0 +1,8 @@
+[
+ {"id":"normal-1","name":"Normal 1","file":"models/normal-1.glb","accel":14,"max":40},
+ {"id":"normal-2","name":"Normal 2","file":"models/normal-2.glb","accel":15,"max":38},
+ {"id":"sports-1","name":"Esportivo 1","file":"models/sports-1.glb","accel":20,"max":52},
+ {"id":"sports-2","name":"Esportivo 2","file":"models/sports-2.glb","accel":21,"max":55},
+ {"id":"suv-1","name":"SUV","file":"models/suv-1.glb","accel":13,"max":42},
+ {"id":"taxi-1","name":"Táxi","file":"models/taxi-1.glb","accel":14,"max":41}
+]
